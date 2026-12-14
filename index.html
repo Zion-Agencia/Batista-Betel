@@ -268,7 +268,8 @@ footer.site{background:var(--navy);color:#c9d9e5;padding:56px 0 34px}
 .dash.active{display:flex}
 .sidebar{width:272px;flex:none;background:linear-gradient(180deg,var(--navy2),var(--navy));color:#d5e4ef;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:26px 18px 20px}
 .sidebar .logo{padding:0 8px 22px;border-bottom:1px solid rgba(255,255,255,.14)}
-.sidebar .logo .lt b{font-size:19px;white-space:nowrap}
+.sidebar .logo .fish{height:38px}
+.sidebar .logo .lt b{font-size:16.5px;letter-spacing:.02em;white-space:nowrap}
 .side-nav{margin-top:22px;display:flex;flex-direction:column;gap:4px;flex:1}
 .side-nav button{display:flex;align-items:center;gap:13px;background:none;border:none;color:#d5e4ef;font-size:15px;font-weight:500;text-align:left;padding:12px 14px;border-radius:10px;min-height:46px;width:100%}
 .side-nav button:hover{background:rgba(255,255,255,.08);color:#fff}
@@ -469,6 +470,77 @@ tr:last-child td{border-bottom:none}
   .testimonial{padding:32px 24px}
   .week-table{padding:6px 16px}
   .greet{padding:26px 22px}
+}
+
+
+/* ---------- Kanban RUTE ---------- */
+.dash-content.wide{max-width:none}
+.k-intro-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:26px;align-items:start;margin-bottom:22px}
+.k-intro-grid .dash-card{margin-bottom:0}
+.rute-legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.rute-letter{background:var(--cream);border:1px solid var(--line2);border-radius:12px;padding:16px 14px;text-align:center}
+.rute-letter .big{font-family:"Barlow Condensed",sans-serif;font-size:40px;font-weight:700;line-height:1;color:var(--blue)}
+.rute-letter .word{font-weight:700;font-size:14px;margin-top:5px;color:var(--navy)}
+.rute-letter .steps{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.4}
+.elo-strip{display:flex;align-items:stretch;gap:10px;margin-top:14px;flex-wrap:wrap}
+.elo-strip .elo-lab{display:flex;align-items:center;font-weight:700;font-size:13px;color:var(--navy)}
+.elo-block{flex:1;min-width:130px;background:#e7f0f4;border:1px solid #cfdee7;border-radius:10px;padding:10px 14px;font-size:13px;color:var(--blue)}
+.elo-block b{font-family:"Barlow Condensed",sans-serif;font-size:22px;margin-right:8px;color:var(--navy2)}
+.checklist{list-style:none;margin:16px 0 0;padding:0}
+.checklist li{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line2);font-size:14.5px}
+.checklist li:last-child{border-bottom:none}
+.checklist label{display:flex;gap:11px;align-items:flex-start;cursor:pointer;flex:1;min-height:28px}
+.checklist input{width:19px;height:19px;flex:none;margin-top:1px;accent-color:var(--blue)}
+.checklist li.done label span{text-decoration:line-through;color:var(--muted)}
+.k-alert-band{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#fdf3e3;border:1.5px solid #e8c07a;border-radius:14px;padding:18px 22px;margin-bottom:20px}
+.k-alert-band .ic{color:#9a5b12}
+.k-alert-band .grow{flex:1;min-width:220px}
+.k-alert-band strong{color:#7a4a0d;font-size:16px}
+.k-alert-band p{margin:3px 0 0;color:#8a6420;font-size:13.5px}
+.k-toolbar{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:16px}
+.k-toolbar .grow{flex:1;min-width:200px}
+.k-toolbar label{display:block;font-weight:600;font-size:13px;margin-bottom:6px;color:var(--ink)}
+.k-toolbar input,.k-toolbar select{width:100%;border:1.5px solid #d8dee3;border-radius:9px;padding:11px 14px;font-size:15px;font-family:inherit;background:#fff;color:var(--ink);min-height:46px}
+.k-toolbar input:focus,.k-toolbar select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(78,157,180,.18)}
+.k-toolbar .btn{min-height:46px}
+.kanban-board{display:flex;gap:16px;overflow-x:auto;align-items:flex-start;padding:6px 2px 20px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.kcol{flex:0 0 268px;scroll-snap-align:start;background:#f3efe4;border:1px solid var(--line);border-radius:16px;padding:16px 14px 8px;min-height:220px}
+.kcol.drag-over{outline:3px dashed var(--teal);outline-offset:-6px;background:#eaf3f5}
+.kcol-head{border-top:6px solid var(--teal);border-radius:4px;padding-top:12px;margin:-16px -14px 0;padding-left:14px;padding-right:14px}
+.kcol-head .row1{display:flex;align-items:center;gap:9px}
+.kcol-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy2);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px}
+.kcol-head h3{font-size:22px;font-weight:700;line-height:1.08;flex:1}
+.kcol-count{flex:none;background:#fff;border:1.5px solid #d8dee3;color:var(--navy);border-radius:999px;min-width:32px;text-align:center;padding:3px 9px;font-weight:700;font-size:13.5px}
+.kcol-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.kcol-tags span{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;background:#e7f0f4;color:var(--blue)}
+.kcol-tags span.elo{background:#f3e9d7;color:#8a6d3b}
+.kcol-desc{font-size:12.5px;color:var(--muted);line-height:1.45;margin:10px 0 14px}
+.kcards{display:flex;flex-direction:column;gap:12px;padding-bottom:8px}
+.kcard{background:#fff;border:1.5px solid var(--line2);border-radius:13px;box-shadow:var(--shadow-sm);padding:14px 15px 12px;cursor:grab}
+.kcard:active{cursor:grabbing}
+.kcard.dragging{opacity:.45}
+.kcard.alert{border-color:#c2610f;box-shadow:0 0 0 2px rgba(217,119,6,.22),var(--shadow-sm)}
+.kcard .kname{display:flex;align-items:center;gap:10px}
+.kcard .kname strong{font-size:15.5px;color:var(--navy);line-height:1.25;flex:1}
+.kcard .mini-avatar{width:36px;height:36px;font-size:12.5px}
+.k-seal{display:inline-flex;align-items:center;gap:6px;background:#fdecec;color:#9a3412;border:1px solid #f0b9a0;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;margin-top:10px}
+.k-meta{margin-top:10px;display:grid;gap:6px;font-size:13px;color:var(--ink);line-height:1.4}
+.k-meta .lab{color:var(--muted);font-weight:600}
+.k-days{display:inline-block;margin-top:11px;background:#eef1f3;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;color:var(--ink)}
+.kcard.alert .k-days{background:#fdf3e3;color:#9a5b12}
+.k-next{margin-top:10px;background:var(--cream);border:1px solid var(--line2);border-radius:9px;padding:8px 11px;font-size:13px;line-height:1.4}
+.k-next b{color:var(--navy)}
+.k-actions{display:flex;gap:8px;margin-top:12px}
+.k-actions button{flex:1;background:#fff;border:1.5px solid #c9d4dc;color:var(--blue);border-radius:999px;font-size:12.5px;font-weight:700;padding:8px 6px;min-height:38px}
+.k-actions button:hover:not(:disabled){border-color:var(--teal);color:var(--teal-dark)}
+.k-actions button:disabled{opacity:.4;cursor:default}
+.k-empty{border:1.5px dashed #cfc8b8;border-radius:12px;padding:20px 14px;text-align:center;color:var(--muted);font-size:13px;background:rgba(255,255,255,.55)}
+.k-hint{font-size:13px;color:var(--muted);margin:0 0 6px}
+@media (max-width:1080px){ .k-intro-grid{grid-template-columns:1fr} }
+@media (max-width:600px){
+  .rute-legend{grid-template-columns:1fr 1fr}
+  .kcol{flex-basis:84vw;max-width:320px}
+  .k-toolbar .btn{width:100%}
 }
 
 /* ---------- responsivo ---------- */
@@ -1160,7 +1232,7 @@ tr:last-child td{border-bottom:none}
     <nav class="side-nav" id="rute-nav">
       <button type="button" data-target="top" class="active"><span class="ic" data-icon="home"></span> Visão Geral</button>
       <button type="button" data-target="rute-funil"><span class="ic" data-icon="grid"></span> Funil de Visitantes</button>
-      <button type="button" data-target="rute-visitantes"><span class="ic" data-icon="users"></span> Visitantes</button>
+      <button type="button" data-goto="#kanban-rute"><span class="ic" data-icon="users"></span> Visitantes</button>
       <button type="button" data-target="rute-tarefas"><span class="ic" data-icon="clipboard-check"></span> Acompanhamento</button>
       <button type="button" data-target="rute-agenda"><span class="ic" data-icon="calendar"></span> Agenda da Semana</button>
       <button type="button" data-target="rute-relatorios"><span class="ic" data-icon="chart"></span> Relatórios</button>
@@ -1192,6 +1264,7 @@ tr:last-child td{border-bottom:none}
           <h2>Olá, Rute!</h2>
           <p>18 visitantes foram acolhidos em dezembro e 3 acompanhamentos vencem até quarta-feira. A Cantata de Natal, domingo às 19h, é a próxima grande oportunidade de recepção.</p>
         </div>
+        <a class="btn btn-teal upper" href="#kanban-rute">Abrir Visitantes — Kanban RUTE</a>
         <span class="demo-badge">Dados fictícios para apresentação</span>
       </section>
 
@@ -1232,18 +1305,11 @@ tr:last-child td{border-bottom:none}
 
       <section class="dash-card" id="rute-funil">
         <h2>Funil de acompanhamento de visitantes</h2>
-        <p class="kicker">Pessoas que passaram por cada etapa nos últimos 90 dias — avance um visitante na tabela abaixo e veja o funil atualizar</p>
+        <p class="kicker">Pessoas que passaram por cada etapa nos últimos 90 dias. O acompanhamento pessoa a pessoa fica na página Visitantes, no quadro Kanban dos 6 passos do RUTE.</p>
         <div class="funnel" id="funnel"></div>
+        <a class="btn btn-teal upper" href="#kanban-rute">Abrir Visitantes — Kanban RUTE</a>
       </section>
 
-      <section class="dash-card" id="rute-visitantes">
-        <h2>Visitantes recentes</h2>
-        <p class="kicker">Últimas pessoas acolhidas nos cultos, com responsável e próxima ação</p>
-        <table>
-          <thead><tr><th>Visitante</th><th>Data da visita</th><th>Origem / culto</th><th>Etapa do funil</th><th>Responsável</th><th>Próxima ação</th><th></th></tr></thead>
-          <tbody id="visitors-body"></tbody>
-        </table>
-      </section>
 
       <div class="dash-cols">
         <section class="dash-card" id="rute-tarefas">
@@ -1449,40 +1515,131 @@ tr:last-child td{border-bottom:none}
   </div>
 </div>
 
+
+<!-- ===================== 10. VISITANTES — KANBAN RUTE ===================== -->
+<div class="dash" id="dash-kanban">
+  <aside class="sidebar" id="sidebar-kanban" aria-label="Menu da administração">
+    <a href="#inicio" class="logo light">
+      <svg class="fish" viewBox="0 0 40 64" aria-hidden="true"><path d="M20 6 C29 17 32 30 20 58 C8 30 11 17 20 6 Z" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M13 2 L27 12 M27 2 L13 12" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><text x="20" y="40" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.5" fill="#fff" transform="rotate(-90 20 36)">BETEL</text></svg>
+      <span class="lt"><b>Igreja Batista Betel</b><span>DIVINÓPOLIS</span></span>
+    </a>
+    <nav class="side-nav">
+      <button type="button" data-goto="#dashboard-rute"><span class="ic" data-icon="home"></span> Visão Geral</button>
+      <button type="button" class="active" data-goto="#kanban-rute"><span class="ic" data-icon="users"></span> Visitantes</button>
+      <button type="button" data-goto="#dashboard-rute"><span class="ic" data-icon="clipboard-check"></span> Acompanhamento</button>
+      <button type="button" data-goto="#dashboard-rute"><span class="ic" data-icon="chart"></span> Relatórios</button>
+    </nav>
+    <div class="side-foot">
+      <div class="side-user"><span class="ic" data-icon="user-circle"></span> Rute Carvalho • Secretaria</div>
+      <button type="button" data-goto="#membro"><span class="ic" data-icon="logout"></span> Deslogar</button>
+    </div>
+  </aside>
+
+  <div class="dash-main">
+    <div class="dash-top">
+      <button class="icon-btn dash-burger" type="button" data-sidebar="sidebar-kanban" aria-label="Abrir menu"><span class="ic" data-icon="menu"></span></button>
+      <div>
+        <h1>Visitantes — Kanban RUTE</h1>
+        <div class="sub2">Segunda-feira, 14 de dezembro de 2026 • Os 6 passos do acolhimento, do primeiro contato à integração</div>
+      </div>
+      <div class="spacer"></div>
+      <span class="demo-badge">Dados fictícios para apresentação</span>
+      <button class="btn btn-blue upper" type="button" id="k-new-btn">+ Novo visitante</button>
+    </div>
+
+    <div class="dash-content wide">
+      <div class="k-intro-grid">
+        <section class="dash-card">
+          <h2>Como ler o quadro</h2>
+          <p class="kicker">Cada coluna é um passo do RUTE. A letra mostra a fase do método e o bloco ELO indica em que parte da jornada a pessoa está.</p>
+          <div class="rute-legend">
+            <div class="rute-letter"><div class="big">R</div><div class="word">Receber</div><div class="steps">Passos 1 e 2<br>Novo visitante e boas-vindas</div></div>
+            <div class="rute-letter"><div class="big">U</div><div class="word">Um a um</div><div class="steps">Passo 3<br>Contato pessoal</div></div>
+            <div class="rute-letter"><div class="big">T</div><div class="word">Trazer de volta</div><div class="steps">Passo 4<br>Segunda visita</div></div>
+            <div class="rute-letter"><div class="big">E</div><div class="word">Enraizar</div><div class="steps">Passos 5 e 6<br>Ministério e integração</div></div>
+          </div>
+          <div class="elo-strip" aria-label="Blocos do ELO">
+            <span class="elo-lab">Blocos do ELO:</span>
+            <span class="elo-block"><b>E</b> Passo 1</span>
+            <span class="elo-block"><b>L</b> Passos 2 e 3</span>
+            <span class="elo-block"><b>O</b> Passos 4, 5 e 6</span>
+          </div>
+        </section>
+
+        <section class="dash-card">
+          <h2 class="with-icon"><span class="ic" data-icon="clipboard-check"></span> Checklist semanal</h2>
+          <p class="kicker">Reunião da equipe de integração • <span id="k-check-progress">0 de 5 itens feitos</span></p>
+          <ul class="checklist" id="k-checklist">
+            <li><label><input type="checkbox"> <span><strong>Ler os alertas do RUTE:</strong> <span id="k-check-alerts">pessoas paradas há mais de 7 dias num passo</span></span></label></li>
+            <li><label><input type="checkbox"> <span>Enviar as boas-vindas de quem chegou no fim de semana</span></label></li>
+            <li><label><input type="checkbox"> <span>Fazer as ligações e áudios do contato pessoal (em até 3 dias)</span></label></li>
+            <li><label><input type="checkbox"> <span>Re-convidar quem não voltou em 15 dias, de preferência para o culto do seu público</span></label></li>
+            <li><label><input type="checkbox"> <span>Confirmar os convites pessoais dos líderes de ministério</span></label></li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="k-alert-band" role="status">
+        <span class="ic" data-icon="bell"></span>
+        <div class="grow">
+          <strong id="k-alert-title">Alertas do RUTE</strong>
+          <p>Quem fica parado num passo por mais de uma semana ganha destaque no quadro. A leitura desses alertas abre o checklist semanal. Quem já está Integrado saiu do acompanhamento e não gera alerta.</p>
+        </div>
+        <button class="btn btn-outline" type="button" id="k-alerts-btn" aria-pressed="false">Ver só alertas</button>
+      </div>
+
+      <div class="k-toolbar">
+        <div class="grow">
+          <label for="k-search">Buscar por nome</label>
+          <input id="k-search" type="search" placeholder="Ex.: Mariana, Família Souza…">
+        </div>
+        <div style="flex:0 1 260px;min-width:200px">
+          <label for="k-owner-filter">Responsável pelo acompanhamento</label>
+          <select id="k-owner-filter"><option value="">Todos os responsáveis</option></select>
+        </div>
+        <button class="btn btn-teal upper" type="button" id="k-new-btn-2">+ Novo visitante</button>
+      </div>
+      <p class="k-hint">Arraste um card para outra coluna ou use os botões Voltar / Avançar. Ao mudar de passo, o contador de dias zera e o alerta some. <span id="k-visible-count"></span></p>
+
+      <div class="kanban-board" id="kanban-board" aria-label="Quadro Kanban com os 6 passos do RUTE"></div>
+    </div>
+    <div class="dash-foot">Igreja Batista Betel de Divinópolis • Visitantes — Kanban RUTE • 2026 • Nomes, telefones e pedidos fictícios para apresentação</div>
+  </div>
+</div>
+
 <div class="scrim" id="scrim"></div>
 
-<!-- modal novo visitante -->
-<div class="modal-back" id="visitor-modal" role="dialog" aria-modal="true" aria-labelledby="visitor-modal-title">
+<!-- modal novo visitante do Kanban -->
+<div class="modal-back" id="k-modal" role="dialog" aria-modal="true" aria-labelledby="k-modal-title">
   <div class="modal">
-    <h2 id="visitor-modal-title">Novo visitante</h2>
-    <p class="kicker">Cadastre quem foi acolhido no culto para acompanhar a integração.</p>
-    <form id="visitor-form" novalidate>
-      <div class="field"><label for="visitor-name">Nome do visitante</label><input id="visitor-name" type="text" placeholder="Ex.: Maria Silva"></div>
-      <div class="field"><label for="visitor-when">Dia e horário da visita</label>
-        <select id="visitor-when">
-          <option>Domingo • 19h00</option>
-          <option>Domingo • 09h00</option>
-          <option>Sábado • 19h30</option>
-          <option>Terça • 19h30</option>
+    <h2 id="k-modal-title">Novo visitante</h2>
+    <p class="kicker">Cadastro do passo 1, como no formulário “Conheça seu propósito” do site. O card entra na coluna Novo visitante.</p>
+    <form id="k-form" novalidate>
+      <div class="field"><label for="k-name">Nome</label><input id="k-name" type="text" placeholder="Ex.: Maria Silva" autocomplete="name"></div>
+      <div class="field"><label for="k-phone">WhatsApp</label><input id="k-phone" type="tel" placeholder="(37) 99999-0000" autocomplete="tel" inputmode="tel"></div>
+      <div class="field"><label for="k-how">Como conheceu a igreja?</label>
+        <select id="k-how">
+          <option>Convite de um amigo ou familiar</option>
+          <option>Formulário “Conheça seu propósito” no site</option>
+          <option>Redes sociais</option>
+          <option>Passei em frente ao templo</option>
+          <option>Ação social da igreja</option>
+          <option>Outro</option>
         </select>
       </div>
-      <div class="field"><label for="visitor-stage">Etapa do funil</label>
-        <select id="visitor-stage"></select>
-      </div>
-      <div class="field"><label for="visitor-owner">Responsável pelo acompanhamento</label>
-        <select id="visitor-owner">
-          <option>Rute Carvalho</option><option>Débora Lima</option><option>Tiago Rocha</option><option>Sara Martins</option>
+      <div class="field"><label for="k-prayer">Pedido de oração (opcional)</label><input id="k-prayer" type="text" placeholder="Podemos orar por você?"></div>
+      <div class="field"><label for="k-owner">Responsável pelo acompanhamento</label>
+        <select id="k-owner">
+          <option>Rute Carvalho</option><option>Débora Lima</option><option>Tiago Rocha</option><option>Sara Martins</option><option>Marcos Ferreira</option>
         </select>
       </div>
-      <div class="field"><label for="visitor-next">Próxima ação</label>
-        <select id="visitor-next">
-          <option>Mensagem de boas-vindas</option><option>Ligação de acolhimento</option><option>Convidar para a Cantata de Natal</option><option>Convidar para um pequeno grupo</option><option>Apresentar a um ministério</option>
-        </select>
+      <div class="field">
+        <label class="check"><input type="checkbox" id="k-lgpd"> <span>Aceito que a igreja use meus dados para contato e acompanhamento (LGPD).</span></label>
       </div>
-      <div class="form-error" id="visitor-error" role="alert"></div>
+      <div class="form-error" id="k-error" role="alert"></div>
       <div class="actions">
-        <button class="btn btn-outline" type="button" id="visitor-cancel">Cancelar</button>
-        <button class="btn btn-blue" type="submit">Adicionar visitante</button>
+        <button class="btn btn-outline" type="button" id="k-cancel">Cancelar</button>
+        <button class="btn btn-blue" type="submit">Adicionar ao quadro</button>
       </div>
     </form>
   </div>
@@ -1549,19 +1706,21 @@ var TITLES = {
   "ministerios":"Ministérios — Igreja Batista Betel","horarios":"Horários — Igreja Batista Betel",
   "contribuicoes":"Contribuições — Igreja Batista Betel","visitar":"Venha nos visitar — Igreja Batista Betel",
   "membro":"Área do membro — Igreja Batista Betel","dashboard-rute":"Dashboard da Rute — Igreja Batista Betel",
-  "dashboard-membro":"Área do Membro — Igreja Batista Betel"
+  "dashboard-membro":"Área do Membro — Igreja Batista Betel",
+  "kanban-rute":"Visitantes — Kanban RUTE — Igreja Batista Betel"
 };
 var currentPage = null;
 function isPage(h){
-  return PUBLIC.indexOf(h) !== -1 || h === "dashboard-rute" || h === "dashboard-membro";
+  return PUBLIC.indexOf(h) !== -1 || h === "dashboard-rute" || h === "dashboard-membro" || h === "kanban-rute";
 }
 function render(h){
   if(!isPage(h)) h = "inicio";
   currentPage = h;
-  var isDash = h.indexOf("dashboard-") === 0;
+  var isDash = h.indexOf("dashboard-") === 0 || h === "kanban-rute";
   document.getElementById("public-site").style.display = isDash ? "none" : "";
   document.getElementById("dash-rute").classList.toggle("active", h === "dashboard-rute");
   document.getElementById("dash-membro").classList.toggle("active", h === "dashboard-membro");
+  document.getElementById("dash-kanban").classList.toggle("active", h === "kanban-rute");
   PUBLIC.forEach(function(p){
     document.getElementById("page-" + p).classList.toggle("active", p === h);
   });
@@ -1740,16 +1899,6 @@ var STAGES = [
   {name:"Conexão com um ministério", cap:"Interesse em grupo", total:27, color:"#175d92", text:"#ffffff"},
   {name:"Integrado", cap:"Membro participante", total:19, color:"#0d3b5f", text:"#ffffff"}
 ];
-var visitors = [
-  {name:"Mariana Costa", when:"13/12/2026", origin:"Domingo • 19h00", stage:2, owner:"Rute Carvalho", next:"Convidar para o PG Centro"},
-  {name:"Rafael Almeida", when:"13/12/2026", origin:"Domingo • 19h00", stage:1, owner:"Débora Lima", next:"Mensagem de boas-vindas"},
-  {name:"Juliana Santos", when:"13/12/2026", origin:"Domingo • 09h00", stage:3, owner:"Rute Carvalho", next:"Confirmar presença na Cantata"},
-  {name:"Lucas Pereira", when:"12/12/2026", origin:"Sábado • Jovens 19h30", stage:4, owner:"Tiago Rocha", next:"Apresentar ao ministério de jovens"},
-  {name:"Fernanda Oliveira", when:"08/12/2026", origin:"Terça • 19h30", stage:2, owner:"Sara Martins", next:"Ligação de acolhimento"},
-  {name:"Carlos Eduardo Mendes", when:"08/12/2026", origin:"Terça • 19h30", stage:1, owner:"Rute Carvalho", next:"Orar pela entrevista de quinta"},
-  {name:"Patrícia Gomes", when:"06/12/2026", origin:"Domingo • 19h00", stage:4, owner:"Débora Lima", next:"Convidar para o estudo de mulheres"},
-  {name:"André Ferreira", when:"06/12/2026", origin:"Domingo • 09h00", stage:5, owner:"Marcos Ferreira", next:"Integrado ao PG Centro"}
-];
 function renderFunnel(){
   var max = Math.max.apply(null, STAGES.map(function(s){ return s.total; }));
   document.getElementById("funnel").innerHTML = STAGES.map(function(s,i){
@@ -1761,30 +1910,7 @@ function renderFunnel(){
       '<div class="cap">' + s.cap + '<br>' + pct + '</div></div>';
   }).join("");
 }
-function renderVisitors(){
-  document.getElementById("visitors-body").innerHTML = visitors.map(function(v,i){
-    var s = STAGES[v.stage];
-    var last = v.stage >= STAGES.length - 1;
-    return '<tr><td data-label="Visitante"><strong>' + v.name + '</strong></td>' +
-      '<td data-label="Data da visita">' + v.when + '</td>' +
-      '<td data-label="Origem / culto">' + v.origin + '</td>' +
-      '<td data-label="Etapa do funil"><span class="stage-pill" style="background:' + s.color + ';color:' + s.text + '">' + s.name + '</span></td>' +
-      '<td data-label="Responsável">' + v.owner + '</td>' +
-      '<td data-label="Próxima ação">' + v.next + '</td>' +
-      '<td data-label="Ação"><button class="advance-btn" type="button" data-advance="' + i + '"' + (last ? " disabled" : "") + '>' + (last ? "Integrado" : "Avançar etapa") + '</button></td></tr>';
-  }).join("");
-  document.querySelectorAll("[data-advance]").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var v = visitors[Number(btn.getAttribute("data-advance"))];
-      if(v.stage >= STAGES.length - 1) return;
-      v.stage += 1;
-      STAGES[v.stage].total += 1; /* funil cumulativo: quem avança também passou pelas etapas anteriores */
-      renderFunnel(); renderVisitors();
-      toast(v.name + " avançou para “" + STAGES[v.stage].name + "”.");
-    });
-  });
-}
-renderFunnel(); renderVisitors();
+renderFunnel();
 
 /* gráfico: últimas 6 semanas (visitantes x presença de domingo) */
 (function(){
@@ -1817,30 +1943,10 @@ renderFunnel(); renderVisitors();
   document.getElementById("chart").innerHTML = svg;
 })();
 
-/* modal novo visitante */
-var modal = document.getElementById("visitor-modal");
-var stageSelect = document.getElementById("visitor-stage");
-stageSelect.innerHTML = STAGES.map(function(s,i){ return '<option value="'+i+'">'+(i+1)+'. '+s.name+'</option>'; }).join("");
-function openModal(){ modal.classList.add("open"); document.getElementById("visitor-name").focus(); }
-function closeModal(){ modal.classList.remove("open"); }
-document.getElementById("new-visitor-btn").addEventListener("click", openModal);
-document.getElementById("visitor-cancel").addEventListener("click", closeModal);
-modal.addEventListener("click", function(ev){ if(ev.target === modal) closeModal(); });
-document.addEventListener("keydown", function(ev){ if(ev.key === "Escape"){ closeModal(); closeSidebars(); } });
-document.getElementById("visitor-form").addEventListener("submit", function(ev){
-  ev.preventDefault();
-  var name = document.getElementById("visitor-name").value.trim();
-  var err = document.getElementById("visitor-error");
-  if(!name){ err.textContent = "Informe o nome do visitante."; err.classList.add("show"); return; }
-  err.classList.remove("show");
-  var stage = Number(stageSelect.value);
-  visitors.unshift({name:name.replace(/</g,"&lt;"), when:"14/12/2026", origin:document.getElementById("visitor-when").value, stage:stage,
-    owner:document.getElementById("visitor-owner").value, next:document.getElementById("visitor-next").value});
-  for(var k=0;k<=stage;k++) STAGES[k].total += 1;
-  renderFunnel(); renderVisitors();
-  document.getElementById("visitor-name").value = "";
-  closeModal();
-  toast(name + " adicionado(a) em “" + STAGES[stage].name + "”.");
+/* "+ Novo visitante" do dashboard abre Visitantes (Kanban RUTE) com o cadastro do passo 1 */
+document.getElementById("new-visitor-btn").addEventListener("click", function(){
+  navigate("kanban-rute");
+  kOpenModal();
 });
 
 /* período / sino / usuário */
@@ -1855,7 +1961,7 @@ document.getElementById("rute-user-btn").addEventListener("click", function(){ t
 
 /* navegação lateral da Rute: rola até a seção do painel */
 var ruteNav = document.getElementById("rute-nav");
-ruteNav.querySelectorAll("button").forEach(function(b){
+ruteNav.querySelectorAll("button[data-target]").forEach(function(b){
   b.addEventListener("click", function(){
     ruteNav.querySelectorAll("button").forEach(function(x){ x.classList.remove("active"); });
     b.classList.add("active");
@@ -1914,7 +2020,7 @@ document.getElementById("prof-save").addEventListener("click", function(){
   toast("Perfil salvo nesta demonstração (dados fictícios).");
 });
 var membroNav = document.getElementById("membro-nav");
-membroNav.querySelectorAll("button").forEach(function(b){
+membroNav.querySelectorAll("button[data-target]").forEach(function(b){
   b.addEventListener("click", function(){
     membroNav.querySelectorAll("button").forEach(function(x){ x.classList.remove("active"); });
     b.classList.add("active");
@@ -1925,6 +2031,240 @@ membroNav.querySelectorAll("button").forEach(function(b){
     if(el) el.scrollIntoView({behavior:"smooth", block:"start"});
   });
 });
+
+
+/* ---------- Kanban de Visitantes — Método RUTE ---------- */
+var KSTAGES = [
+  {name:"Novo visitante", rute:"Receber", elo:"E", color:"#a97e3f",
+   desc:"Visita ou formulário “Conheça seu propósito” no site. Cadastro com nome, WhatsApp, como conheceu a igreja e pedido de oração, com aceite LGPD."},
+  {name:"Boas-vindas", rute:"Receber", elo:"L", color:"#4e9db4",
+   desc:"Mensagem de agradecimento no mesmo dia ou no dia seguinte, com convite para o próximo culto."},
+  {name:"Contato pessoal", rute:"Um a um", elo:"L", color:"#2f7ea6",
+   desc:"Em até 3 dias, ligação ou áudio da equipe de integração. O pedido de oração é retomado aqui."},
+  {name:"Segunda visita", rute:"Trazer de volta", elo:"O", color:"#175d92",
+   desc:"Registro da volta. Quem não voltou em 15 dias recebe novo convite, de preferência para o culto do seu público."},
+  {name:"Conexão com um ministério", rute:"Enraizar", elo:"O", color:"#14507f",
+   desc:"Um líder de ministério convida pessoalmente para participar e servir."},
+  {name:"Integrado", rute:"Enraizar", elo:"O", color:"#0d3b5f",
+   desc:"Frequenta cultos e um ministério com regularidade, sai do acompanhamento de visitante e caminha para ser membro."}
+];
+var kSeq = 0;
+function kCard(stage,name,when,how,prayer,owner,days,next,phone){
+  return {id:++kSeq, stage:stage, name:name, when:when, how:how, prayer:prayer, owner:owner, days:days, next:next, phone:phone};
+}
+var kCards = [
+  /* 1. Novo visitante */
+  kCard(0,"Família Souza","Domingo 13/12 • 19h00","Convite de um amigo","Novo emprego para o pai da família","Rute Carvalho",1,"Enviar mensagem de boas-vindas hoje","(37) 99999-0011"),
+  kCard(0,"Beatriz Lima","Formulário do site • 14/12","Redes sociais","Ansiedade e sono tranquilo","Débora Lima",0,"Boas-vindas e convite para terça, 19h30","(37) 99999-0013"),
+  kCard(0,"Camila Duarte","Formulário do site • 12/12","Formulário “Conheça seu propósito”","Sem pedido registrado","Sara Martins",2,"Enviar boas-vindas e apresentar a igreja","(37) 99999-0014"),
+  kCard(0,"João Pedro Martins","Domingo 06/12 • 09h00","Passou em frente ao templo","Saúde da mãe","Rute Carvalho",8,"Enviar as boas-vindas atrasadas e pedir desculpas pela demora","(37) 99999-0015"),
+  /* 2. Boas-vindas */
+  kCard(1,"Rafael Oliveira","Domingo 13/12 • 19h00","Convite de um amigo","Restauração da família","Débora Lima",1,"Áudio de contato pessoal em até 3 dias","(37) 99999-0012"),
+  kCard(1,"Thiago Santos","Sábado 12/12 • Jovens 19h30","Convite de um colega de escola","Sem pedido registrado","Tiago Rocha",2,"Ligar retomando a conversa do culto de jovens","(37) 99999-0016"),
+  kCard(1,"Larissa Mendes","Formulário do site • 10/12","Redes sociais","Novo começo após a mudança de cidade","Sara Martins",4,"Ligação da equipe de integração","(37) 99999-0017"),
+  kCard(1,"Bruno Carvalho","Domingo 29/11 • 19h00","Ação social da igreja","Emprego e provisão da casa","Rute Carvalho",9,"Fazer o contato pessoal que ficou pendente","(37) 99999-0018"),
+  /* 3. Contato pessoal */
+  kCard(2,"Mariana Costa","Domingo 13/12 • 19h00","Convite de uma amiga","Família e novo trabalho","Rute Carvalho",1,"Convidar para o Pequeno Grupo Centro, quinta 20h","(37) 99999-0019"),
+  kCard(2,"Carlos Eduardo Mendes","Terça 08/12 • 19h30","Convite de um colega de trabalho","Entrevista de emprego na quinta","Rute Carvalho",3,"Retomar o pedido de oração depois da entrevista","(37) 99999-0021"),
+  kCard(2,"Fernanda Oliveira","Terça 08/12 • 19h30","Redes sociais","Saúde do filho pequeno","Sara Martins",5,"Ligação de acolhimento e oração com ela","(37) 99999-0022"),
+  kCard(2,"Roberto Nunes","Domingo 22/11 • 09h00","Passou em frente ao templo","Casamento e filhos","Marcos Ferreira",11,"Retomar o contato e convidar para domingo 19h","(37) 99999-0023"),
+  /* 4. Segunda visita */
+  kCard(3,"Juliana Castro","Voltou domingo 13/12 • 09h00","Convite de uma vizinha","Crianças e adaptação na escola nova","Rute Carvalho",1,"Confirmar presença na Cantata de Natal","(37) 99999-0024"),
+  kCard(3,"Marcos Vinícius","Voltou sábado 12/12 • Jovens","Convite de um amigo","Sem pedido registrado","Tiago Rocha",2,"Convidar para o próximo culto de jovens","(37) 99999-0025"),
+  kCard(3,"Felipe Augusto","Voltou terça 08/12 • 19h30","Redes sociais","Direção para os estudos","Débora Lima",4,"Registrar a volta e sondar interesse em grupo","(37) 99999-0026"),
+  kCard(3,"Aline Ribeiro","Primeira visita 29/11 • 19h00","Convite de uma amiga","Saúde emocional","Sara Martins",10,"Novo convite para o estudo de mulheres, quarta 19h30","(37) 99999-0027"),
+  /* 5. Conexão com um ministério */
+  kCard(4,"Família Almeida","Domingo 30/11 • 19h00","Convite de um amigo","Unidade da família","Marcos Ferreira",6,"Líder do PG Centro convida pessoalmente para quinta","(37) 99999-0028"),
+  kCard(4,"Lucas Pereira","Sábado 12/12 • Jovens 19h30","Convite de um amigo","Sem pedido registrado","Tiago Rocha",2,"Apresentar pessoalmente à equipe de jovens","(37) 99999-0029"),
+  kCard(4,"Gabriel Santos","Domingo 22/11 • 19h00","Redes sociais","Família e futuro na música","Felipe Santos",5,"Convidar para o ensaio do louvor, sexta 19h30","(37) 99999-0030"),
+  kCard(4,"Patrícia Gomes","Domingo 06/12 • 19h00","Convite de uma amiga","Mãe em tratamento de saúde","Débora Lima",8,"Líder de mulheres faz o convite pessoal esta semana","(37) 99999-0031"),
+  /* 6. Integrado */
+  kCard(5,"Ana Paula Ribeiro","Cultos e louvor/recepção","Convite de uma amiga","Gratidão pela nova fase","Rute Carvalho",30,"Acompanhar a caminhada para a membresia","(37) 99999-0020"),
+  kCard(5,"André Ferreira","Pequeno Grupo Centro","Convite de um colega","Família","Marcos Ferreira",12,"Integrado ao PG Centro; convidar para servir na recepção","(37) 99999-0032"),
+  kCard(5,"Vanessa Lima","Ação Social • sábados","Ação social da igreja","Sem pedido registrado","Sara Martins",18,"Servindo nas entregas de cestas de Natal","(37) 99999-0033"),
+  kCard(5,"Diego Martins","Pequeno Grupo Centro","Redes sociais","Trabalho e família","Tiago Rocha",9,"Frequentando grupo e culto de jovens","(37) 99999-0034")
+];
+var kOnlyAlerts = false;
+function kEsc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function kIsAlert(c){ return c.stage < KSTAGES.length - 1 && c.days > 7; }
+function kInitials(name){
+  var parts = name.replace(/^Família\s+/,"").split(/\s+/).filter(Boolean);
+  var a = parts[0] ? parts[0][0] : "?";
+  var b = parts.length > 1 ? parts[parts.length-1][0] : "";
+  return (a + b).toUpperCase();
+}
+function kDaysLabel(c){
+  if(c.days === 0) return "Entrou hoje neste passo";
+  if(c.days === 1) return "Há 1 dia neste passo";
+  return "Há " + c.days + " dias neste passo";
+}
+function kVisible(c){
+  var q = document.getElementById("k-search").value.trim().toLowerCase();
+  var owner = document.getElementById("k-owner-filter").value;
+  if(kOnlyAlerts && !kIsAlert(c)) return false;
+  if(owner && c.owner !== owner) return false;
+  if(q && c.name.toLowerCase().indexOf(q) === -1) return false;
+  return true;
+}
+function renderKanban(){
+  var board = document.getElementById("kanban-board");
+  var visibleTotal = 0;
+  board.innerHTML = KSTAGES.map(function(st, si){
+    var all = kCards.filter(function(c){ return c.stage === si; });
+    var shown = all.filter(kVisible);
+    visibleTotal += shown.length;
+    var cardsHtml = shown.map(function(c){
+      var alert = kIsAlert(c);
+      return '<article class="kcard' + (alert ? " alert" : "") + '" draggable="true" data-kcard="' + c.id + '" aria-label="' + kEsc(c.name) + '">' +
+        '<div class="kname"><span class="mini-avatar" aria-hidden="true">' + kEsc(kInitials(c.name)) + '</span><strong>' + kEsc(c.name) + '</strong></div>' +
+        (alert ? '<span class="k-seal">Alerta: parado há ' + c.days + ' dias</span>' : "") +
+        '<div class="k-meta">' +
+          '<div><span class="lab">Visita:</span> ' + kEsc(c.when) + '</div>' +
+          '<div><span class="lab">Como conheceu:</span> ' + kEsc(c.how) + '</div>' +
+          '<div><span class="lab">Pedido de oração:</span> ' + kEsc(c.prayer) + '</div>' +
+          '<div><span class="lab">Responsável:</span> ' + kEsc(c.owner) + '</div>' +
+          '<div><span class="lab">WhatsApp:</span> ' + kEsc(c.phone) + '</div>' +
+        '</div>' +
+        '<span class="k-days">' + kDaysLabel(c) + '</span>' +
+        '<div class="k-next"><b>Próxima ação:</b> ' + kEsc(c.next) + '</div>' +
+        '<div class="k-actions">' +
+          '<button type="button" data-kmove="-1" data-kid="' + c.id + '"' + (si === 0 ? " disabled" : "") + '>← Voltar</button>' +
+          '<button type="button" data-kmove="1" data-kid="' + c.id + '"' + (si === KSTAGES.length-1 ? " disabled" : "") + '>' + (si === KSTAGES.length-1 ? "Integrado ✓" : "Avançar →") + '</button>' +
+        '</div></article>';
+    }).join("");
+    if(!shown.length) cardsHtml = '<div class="k-empty">Nenhuma pessoa neste passo' + ((kOnlyAlerts || document.getElementById("k-search").value || document.getElementById("k-owner-filter").value) ? " com os filtros atuais" : "") + '.</div>';
+    return '<section class="kcol" data-kcol="' + si + '" aria-label="Passo ' + (si+1) + ': ' + st.name + '">' +
+      '<div class="kcol-head" style="border-top-color:' + st.color + '">' +
+        '<div class="row1"><span class="kcol-num">' + (si+1) + '</span><h3>' + st.name + '</h3><span class="kcol-count" title="Pessoas neste passo">' + all.length + '</span></div>' +
+        '<div class="kcol-tags"><span>RUTE: ' + st.rute + '</span><span class="elo">ELO: bloco ' + st.elo + '</span></div>' +
+        '<p class="kcol-desc">' + st.desc + '</p>' +
+      '</div><div class="kcards">' + cardsHtml + '</div></section>';
+  }).join("");
+
+  var alerts = kCards.filter(kIsAlert).length;
+  document.getElementById("k-alert-title").textContent =
+    alerts === 0 ? "Nenhum alerta do RUTE agora" :
+    alerts === 1 ? "1 pessoa parada há mais de 7 dias num passo" :
+    alerts + " pessoas paradas há mais de 7 dias num passo";
+  document.getElementById("k-check-alerts").textContent =
+    alerts === 0 ? "nenhuma pessoa parada há mais de 7 dias" :
+    alerts === 1 ? "1 pessoa parada há mais de 7 dias num passo" :
+    alerts + " pessoas paradas há mais de 7 dias num passo";
+  document.getElementById("k-visible-count").textContent =
+    "Mostrando " + visibleTotal + " de " + kCards.length + " pessoas no quadro.";
+
+  board.querySelectorAll("[data-kmove]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var card = kCards.filter(function(c){ return c.id === Number(btn.getAttribute("data-kid")); })[0];
+      if(card) kMove(card, card.stage + Number(btn.getAttribute("data-kmove")));
+    });
+  });
+  board.querySelectorAll("[data-kcard]").forEach(function(el){
+    el.addEventListener("dragstart", function(ev){
+      el.classList.add("dragging");
+      try{ ev.dataTransfer.setData("text/plain", el.getAttribute("data-kcard")); ev.dataTransfer.effectAllowed = "move"; }catch(e){}
+    });
+    el.addEventListener("dragend", function(){
+      el.classList.remove("dragging");
+      board.querySelectorAll(".kcol").forEach(function(col){ col.classList.remove("drag-over"); });
+    });
+  });
+  board.querySelectorAll("[data-kcol]").forEach(function(col){
+    col.addEventListener("dragover", function(ev){
+      ev.preventDefault();
+      try{ ev.dataTransfer.dropEffect = "move"; }catch(e){}
+      col.classList.add("drag-over");
+    });
+    col.addEventListener("dragleave", function(){ col.classList.remove("drag-over"); });
+    col.addEventListener("drop", function(ev){
+      ev.preventDefault();
+      col.classList.remove("drag-over");
+      var id = "";
+      try{ id = ev.dataTransfer.getData("text/plain"); }catch(e){}
+      var card = kCards.filter(function(c){ return c.id === Number(id); })[0];
+      if(card) kMove(card, Number(col.getAttribute("data-kcol")));
+    });
+  });
+}
+function kMove(card, newStage){
+  newStage = Math.max(0, Math.min(KSTAGES.length - 1, newStage));
+  if(newStage === card.stage) return;
+  card.stage = newStage;
+  card.days = 0; /* mudou de passo: zera o contador e limpa o alerta */
+  renderKanban();
+  toast(card.name + " agora está em “" + (newStage+1) + ". " + KSTAGES[newStage].name + "”.");
+}
+/* filtro por responsável */
+(function(){
+  var owners = [];
+  kCards.forEach(function(c){ if(owners.indexOf(c.owner) === -1) owners.push(c.owner); });
+  owners.sort();
+  document.getElementById("k-owner-filter").innerHTML =
+    '<option value="">Todos os responsáveis</option>' +
+    owners.map(function(o){ return '<option>' + kEsc(o) + '</option>'; }).join("");
+})();
+document.getElementById("k-search").addEventListener("input", renderKanban);
+document.getElementById("k-owner-filter").addEventListener("change", renderKanban);
+document.getElementById("k-alerts-btn").addEventListener("click", function(){
+  kOnlyAlerts = !kOnlyAlerts;
+  this.textContent = kOnlyAlerts ? "Mostrar todos" : "Ver só alertas";
+  this.setAttribute("aria-pressed", kOnlyAlerts ? "true" : "false");
+  renderKanban();
+});
+/* checklist semanal */
+document.getElementById("k-checklist").addEventListener("change", function(){
+  var boxes = this.querySelectorAll('input[type="checkbox"]');
+  var done = 0;
+  boxes.forEach(function(b){
+    b.closest("li").classList.toggle("done", b.checked);
+    if(b.checked) done++;
+  });
+  document.getElementById("k-check-progress").textContent = done + " de " + boxes.length + " itens feitos";
+});
+/* modal novo visitante do Kanban */
+var kModal = document.getElementById("k-modal");
+function kOpenModal(){ kModal.classList.add("open"); document.getElementById("k-name").focus(); }
+function kCloseModal(){ kModal.classList.remove("open"); }
+document.getElementById("k-new-btn").addEventListener("click", kOpenModal);
+document.getElementById("k-new-btn-2").addEventListener("click", kOpenModal);
+document.getElementById("k-cancel").addEventListener("click", kCloseModal);
+kModal.addEventListener("click", function(ev){ if(ev.target === kModal) kCloseModal(); });
+document.addEventListener("keydown", function(ev){ if(ev.key === "Escape"){ kCloseModal(); closeSidebars(); } });
+var kPhone = document.getElementById("k-phone");
+kPhone.addEventListener("input", function(){
+  var d = kPhone.value.replace(/\D/g,"").slice(0,11);
+  var out = d;
+  if(d.length > 2) out = "(" + d.slice(0,2) + ") " + d.slice(2);
+  if(d.length > 7) out = "(" + d.slice(0,2) + ") " + d.slice(2,7) + "-" + d.slice(7);
+  kPhone.value = out;
+});
+document.getElementById("k-form").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var name = document.getElementById("k-name").value.trim();
+  var phoneDigits = kPhone.value.replace(/\D/g,"");
+  var err = document.getElementById("k-error");
+  function fail(msg, focusEl){ err.textContent = msg; err.classList.add("show"); if(focusEl) focusEl.focus(); }
+  if(!name) return fail("Informe o nome do visitante.", document.getElementById("k-name"));
+  if(phoneDigits.length < 10) return fail("Informe um WhatsApp válido com DDD, ex.: (37) 99999-0000.", kPhone);
+  if(!document.getElementById("k-lgpd").checked) return fail("É preciso o aceite LGPD para cadastrar e acompanhar o visitante.", document.getElementById("k-lgpd"));
+  err.classList.remove("show");
+  var prayer = document.getElementById("k-prayer").value.trim() || "Sem pedido registrado";
+  kCards.unshift(kCard(0, name, "Cadastro de hoje • 14/12", document.getElementById("k-how").value,
+    prayer, document.getElementById("k-owner").value, 0,
+    "Enviar mensagem de boas-vindas hoje ou amanhã", kPhone.value));
+  /* garante que o card novo apareça mesmo com filtros ativos */
+  document.getElementById("k-search").value = "";
+  document.getElementById("k-owner-filter").value = "";
+  if(kOnlyAlerts) document.getElementById("k-alerts-btn").click();
+  renderKanban();
+  document.getElementById("k-name").value = "";
+  kPhone.value = "";
+  document.getElementById("k-prayer").value = "";
+  document.getElementById("k-lgpd").checked = false;
+  kCloseModal();
+  toast(name + " entrou na coluna “1. Novo visitante”.");
+});
+renderKanban();
 
 route();
 })();
